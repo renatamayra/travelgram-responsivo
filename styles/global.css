@@ -65,6 +65,13 @@ p {
 a {
   text-decoration: none;
   color: inherit;
+  font-size: 1rem;
+}
+
+a:hover {
+  color: var(--brand-color);
+  text-decoration: underline;
+  font-size: 1rem;
 }
 
 ul[role="list"] {

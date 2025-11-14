@@ -22,7 +22,7 @@
   --max-width: 360px;
   width: min(var(--max-width), 100% - var(--px-md) * 2);
   margin-inline: auto;
-  border: solid 4px red;
+  border: solid 3px blue;
 }
 
 .desktop-only {
@@ -34,9 +34,29 @@
   gap: 1rem;
 }
 
+.flex {
+  display: flex;
+}
+
+.items-center { 
+  align-items: center;
+}
+
+.gap-1 {
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+}
+
+.btn-search:hover img {
+  content: url(../assets/icons/MagnifyingGlass-hover.svg);
+}
+
 @media (width >= 80em) {
   .container {
-    --max-width: 80rem
+    --max-width: 1280px;
   }
 
   .desktop-only {
