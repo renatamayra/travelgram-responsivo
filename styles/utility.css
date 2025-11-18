@@ -22,7 +22,6 @@
   --max-width: 360px;
   width: min(var(--max-width), 100% - var(--px-md) * 2);
   margin-inline: auto;
-  border: solid 3px blue;
 }
 
 .desktop-only {
@@ -40,6 +39,10 @@
 
 .items-center { 
   align-items: center;
+}
+
+.gap-\.5 {
+  gap: .5rem;
 }
 
 .gap-1 {
